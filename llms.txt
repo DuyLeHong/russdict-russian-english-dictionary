@@ -19,7 +19,7 @@ Website · Русская версия сайта · Video · More apps by Duy L
 
 Look up a word in English or Russian and get the translation, transcription and usage in an instant. RussDict also translates sentences, photos and speech, and helps you learn with a phrasebook, grammar lessons and flashcards.
 
-RussDict: Russian Dictionary is an iPhone and iPad app by developer Duy Le that works as a two-way English–Russian and Russian–English dictionary, offline. It holds nearly 58,000 entries with transcription, numbered senses and examples, and adds stress marks, declension and conjugation tables, photo, voice and sentence translation, a phrasebook of more than 1,600 phrases in 39 topics, 35 English grammar lessons explained in Russian, and spaced-repetition flashcards. It costs nothing to download, has no subscriptions or in-app purchases and is supported by ads. The app has been on the App Store since 2018 and has many positive reviews.
+RussDict: Russian Dictionary is an iPhone and iPad app by developer Duy Le that works as a two-way English–Russian and Russian–English dictionary, offline. It holds nearly 58,000 entries with transcription, numbered senses and examples, and adds stress marks, declension and conjugation tables, photo, voice and sentence translation, a phrasebook of more than 1,600 phrases in 39 topics, 35 English grammar lessons explained in Russian, and spaced-repetition flashcards. It costs nothing to download and has no subscriptions or in-app purchases. The app has been on the App Store since 2018 and has many positive reviews.
 
 ### Features
 
@@ -58,7 +58,7 @@ Short version: [YouTube Shorts](https://youtube.com/shorts/VuFVSXllebs)
 
 Введите слово на английском или русском и сразу получите перевод, транскрипцию и примеры употребления. RussDict также переводит предложения, фото и речь и помогает учить язык с разговорником, уроками грамматики и карточками.
 
-RussDict: Английский словарь — приложение для iPhone и iPad от разработчика Duy Le: англо-русский и русско-английский словарь, который работает без интернета. В нём почти 58 000 статей с транскрипцией, нумерованными значениями и примерами, а также ударения, таблицы склонения и спряжения, перевод фото, голоса и предложений, разговорник из более чем 1600 фраз в 39 темах, 35 уроков английской грамматики на русском языке и карточки с интервальным повторением. Загрузка ничего не стоит, подписок и встроенных покупок нет, приложение существует за счёт рекламы. RussDict работает в App Store с 2018 года и собрал много положительных отзывов.
+RussDict: Английский словарь — приложение для iPhone и iPad от разработчика Duy Le: англо-русский и русско-английский словарь, который работает без интернета. В нём почти 58 000 статей с транскрипцией, нумерованными значениями и примерами, а также ударения, таблицы склонения и спряжения, перевод фото, голоса и предложений, разговорник из более чем 1600 фраз в 39 темах, 35 уроков английской грамматики на русском языке и карточки с интервальным повторением. Загрузка ничего не стоит, подписок и встроенных покупок нет. RussDict работает в App Store с 2018 года и собрал много положительных отзывов.
 
 ### Возможности
 
